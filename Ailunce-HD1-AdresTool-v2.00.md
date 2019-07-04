@@ -16,10 +16,6 @@
 <p align="center">
 <a href="https://github.com/BM-Database" target="_blank"><img src="../raw/master/img/Anytone AdresTool v 2.00.png" width="360"></a>
 <br>
-<a href="https://www.communicationworld.nl" target="_blank"><img src="../raw/master/img/logo-comworld.jpg" width="360"></a>
-<br>
-<a href="https://www.wimo.com" target="_blank"><img src="../raw/master/img/logo-wimo.jpg" width="360"></a>
-<br>
 </p>
 <hr>
 <h2 id="english">Brandmeister database tools for Tytera, Ailunce and Anytone
