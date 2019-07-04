@@ -18,7 +18,7 @@
 <br>
 </p>
 <hr>
-<h2 id="english">Brandmeister database tools for Tytera, Ailunce and Anytone
+<h2 id="english">Brandmeister database tools for Anytone
 </h2>
 <li>
 <a href="https://github.com/BM-Database/database-tools/blob/master/Anytone%20AdresTool%20v%202.00.rar?raw=true">Anytone AdresTool v2.00</a>
@@ -27,7 +27,7 @@
 The Anytone AdresTool v2.00 modified by PD1LOI, can be used to download the latest user database.
 <br>
 <hr>
-<h2 id="dutch">Brandmeister database tools voor Tytera, Ailunce en Anytone
+<h2 id="dutch">Brandmeister database tools voor Anytone
 </h2>
 <li>
 <a href="https://github.com/BM-Database/database-tools/blob/master/Anytone%20AdresTool%20v%202.00.rar?raw=true">Anytone AdresTool v2.00</a>
@@ -36,7 +36,7 @@ The Anytone AdresTool v2.00 modified by PD1LOI, can be used to download the late
 De Anytone AdresTool v2.00 aangepast door PD1LOI, kan worden gebruikt om de laatste user database te downloaden.
 <br>
 <hr>
-<h2 id="german">Brandmeister database tools für Tytera, Ailunce und Anytone
+<h2 id="german">Brandmeister database tools für Anytone
 </h2>
 <li>
 <a href="https://github.com/BM-Database/database-tools/blob/master/Anytone%20AdresTool%20v%202.00.rar?raw=true">Anytone AdresTool v2.00</a>
