@@ -29,33 +29,17 @@ The TyteraFlashTool v2.00 KD4Z made by KG5RKI and modified by PD1LOI, can be use
 <h2 id="dutch">Brandmeister database tools voor Tytera</h2>
 <li>
 <a href="https://github.com/BM-Database/database-tools/blob/master/TyteraFlashTool%20v2.00-KD4Z.rar?raw=true">TyteraFlashTool v2.00</a>
-</li>
+</li><br>
 De TyteraFlashTool v2.00 KD4Z van KG5RKI en aangepast door PD1LOI, kan worden gebruikt om firmware te downloaden/flashen en laatste user database te downloaden/flashen.
 <br>
 <hr>
-<h2 id="german">Brandmeister database tools für Tytera, Ailunce und Anytone
+<h2 id="german">Brandmeister database tools für Tytera
 </h2>
 <li>
 <a href="https://github.com/BM-Database/database-tools/blob/master/TyteraFlashTool%20v2.00-KD4Z.rar?raw=true">TyteraFlashTool v2.00</a>
 </li>
-<li>
-<a href="https://github.com/BM-Database/database-tools/blob/master/Ailunce%20HD1-AdresTool-v%202.00.rar?raw=true">Ailunce HD1 AdresTool v2.00</a>
-</li>
-<li>
-<a href="https://github.com/BM-Database/database-tools/blob/master/Anytone%20AdresTool%20v%202.00.rar?raw=true">Anytone AdresTool v2.00</a>
-</li>
-<br>
-<b>Tytera MD380 & MD390</b>
 <br>
 Das TyteraFlashTool v2.00 KD4Z von KG5RKI und von PD1LOI modifiziert, kan verwendet werden um die firmware zu downloaden/flashen und die letzte user database zu downloaden/flashen.
-<br><br>
-<b>Ailunce HD1</b>
-<br>
-Das Ailunce HD1 AdresTool v2.00 von PD1LOI modifiziert, kan verwendet werden um die letzte user database zu downloaden.
-<br><br>
-<b>Anytone</b>
-<br>
-Das Anytone AdresTool v2.00 von PD1LOI modifiziert, kan verwendet werden um die letzte user database zu downloaden.
 <br>
 <hr>
 <h1 id="helpus">Sorry we did not find your language</h1>
