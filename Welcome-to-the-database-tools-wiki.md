@@ -1,4 +1,3 @@
-
 <p align="center">
 <a href="#english">English</a> - 
 <a href="#dutch">Dutch</a> - 
@@ -12,6 +11,16 @@
 <a href="#helpus">Japanese</a> -
 <a href="#helpus">All others</a>
 <br>
+<hr>
+<br>
+<p align="center">
+<a href="https://github.com/BM-Database" target="_blank"><img src="img/BM-logo2.gif" width="360"></a>
+<br>
+<a href="https://www.communicationworld.nl" target="_blank"><img src="img/logo-comworld.jpg" width="360"></a>
+<br>
+<a href="https://www.wimo.com" target="_blank"><img src="img/logo-wimo.jpg" width="360"></a>
+<br>
+</p>
 <hr>
 <h2 id="english">Brandmeister database tools for Tytera, Ailunce and Anytone
 </h2>
@@ -91,4 +100,3 @@ Das Anytone AdresTool v2.00 von PD1LOI modifiziert, kan verwendet werden um die 
 <h1 id="helpus">Sorry we did not find your language</h1>
 <br>
 Your language here ? send us the text :)
-
