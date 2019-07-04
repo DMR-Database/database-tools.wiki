@@ -36,7 +36,7 @@ The Ailunce HD1 AdresTool v2.00 modified by PD1LOI, can be used to download the 
 De Ailunce HD1 AdresTool v2.00 aangepast door PD1LOI, kan worden gebruikt om de laatste user database te downloaden.
 <br>
 <hr>
-<h2 id="german">Brandmeister database tools für Tytera, Ailunce und Anytone
+<h2 id="german">Brandmeister database tools für Ailunce HD1
 </h2>
 <li>
 <a href="https://github.com/BM-Database/database-tools/blob/master/Ailunce%20HD1-AdresTool-v%202.00.rar?raw=true">Ailunce HD1 AdresTool v2.00</a>
