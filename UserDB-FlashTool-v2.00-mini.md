@@ -20,7 +20,7 @@
 <hr>
 <h2 id="english">Brandmeister database tools for Tytera</h2>
 <li>
-<a href="https://github.com/BM-Database/database-tools/blob/master/TyteraFlashTool%20v2.00-KD4Z.rar?raw=true">UserDB FlashTool v2.00 mini</a>
+<a href="https://github.com/BM-Database/database-tools/raw/master/UserDB-FlashTool-v%202.00-mini-NL.rar">UserDB FlashTool v2.00 mini</a>
 </li>
 <br>
 The UserDB FlashTool v2.00 mini modified by PD1LOI, can be used to download and flash the latest user database.
@@ -28,7 +28,7 @@ The UserDB FlashTool v2.00 mini modified by PD1LOI, can be used to download and 
 <hr>
 <h2 id="dutch">Brandmeister database tools voor Tytera</h2>
 <li>
-<a href="https://github.com/BM-Database/database-tools/blob/master/TyteraFlashTool%20v2.00-KD4Z.rar?raw=true">UserDB FlashTool v2.00 mini</a>
+<a href="https://github.com/BM-Database/database-tools/raw/master/UserDB-FlashTool-v%202.00-mini-NL.rar">UserDB FlashTool v2.00 mini</a>
 </li><br>
 De UserDB FlashTool v2.00 mini aangepast door PD1LOI, kan worden gebruikt om de laatste user database te downloaden en flashen.
 <br>
@@ -36,7 +36,7 @@ De UserDB FlashTool v2.00 mini aangepast door PD1LOI, kan worden gebruikt om de 
 <h2 id="german">Brandmeister database tools für Tytera
 </h2>
 <li>
-<a href="https://github.com/BM-Database/database-tools/blob/master/TyteraFlashTool%20v2.00-KD4Z.rar?raw=true">UserDB FlashTool v2.00 mini</a>
+<a href="https://github.com/BM-Database/database-tools/raw/master/UserDB-FlashTool-v%202.00-mini-NL.rar">UserDB FlashTool v2.00 mini</a>
 </li>
 <br>
 Das UserDB FlashTool v2.00 mini von PD1LOI modifiziert, kan verwendet werden um die die letzte user database zu downloaden ind flashen.
