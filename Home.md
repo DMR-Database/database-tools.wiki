@@ -54,6 +54,7 @@ The TyteraFlashTool v2.00 KD4Z made by KG5RKI and modified by PD1LOI, can be use
 <br><br>
 The UserDB FlashTool v2.00 mini modified by PD1LOI, can be used to download and flash the latest user database.
 <br><br>
+<b>Tytera MD-2017</b>
 <br>
 The Tytera-2017 UserDbTool v2.00 modified by PD1LOI, can be used to download/flash firmware and to download/flash the latest user database.
 <br>
