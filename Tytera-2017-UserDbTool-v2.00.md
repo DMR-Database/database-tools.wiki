@@ -23,7 +23,7 @@
 <a href="https://github.com/BM-Database/database-tools/blob/master/Tytera-2017%20UserDbTool%20-%202.00.rar?raw=true">Tytera-2017 UserDbTool v2.00</a>
 </li>
 <br>
-The Tytera-2017 UserDbTool v2.00 modified by PD1LOI, can be used to download/flash firmware and to download/flash the latest user database.
+The Tytera-2017 UserDbTool v2.00 modified by PD1LOI, can be used to download the latest user database.
 <br>
 <hr>
 <h2 id="dutch">Brandmeister database tools voor Tytera MD-2017</h2>
@@ -31,7 +31,7 @@ The Tytera-2017 UserDbTool v2.00 modified by PD1LOI, can be used to download/fla
 <a href="https://github.com/BM-Database/database-tools/blob/master/Tytera-2017%20UserDbTool%20-%202.00.rar?raw=true">Tytera-2017 UserDbTool v2.00</a>
 </li>
 <br>
-De Tytera-2017 UserDbTool v2.00 aangepast door PD1LOI, kan worden gebruikt om firmware te downloaden/flashen en laatste user database te downloaden/flashen.
+De Tytera-2017 UserDbTool v2.00 aangepast door PD1LOI, kan worden gebruikt om de laatste user database te downloaden.
 <br>
 <hr>
 <h2 id="german">Brandmeister database tools für Tytera MD-2017</h2>
@@ -39,7 +39,7 @@ De Tytera-2017 UserDbTool v2.00 aangepast door PD1LOI, kan worden gebruikt om fi
 <a href="https://github.com/BM-Database/database-tools/blob/master/Tytera-2017%20UserDbTool%20-%202.00.rar?raw=true">Tytera-2017 UserDbTool v2.00</a>
 </li>
 <br>
-Das TTytera-2017 UserDbTool v2.00 von PD1LOI modifiziert, kan verwendet werden um die firmware zu downloaden/flashen und die letzte user database zu downloaden/flashen.
+Das TTytera-2017 UserDbTool v2.00 von PD1LOI modifiziert, kan verwendet werden um die letzte user database zu downloaden.
 <br>
 <hr>
 <h1 id="helpus">Sorry we did not find your language</h1>
