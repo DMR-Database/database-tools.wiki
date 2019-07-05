@@ -22,7 +22,7 @@
 <br>
 </p>
 <hr>
-<h2 id="english">Brandmeister database tools for TAilunce, Anytone and Tytera 
+<h2 id="english">Brandmeister database tools for Ailunce, Anytone and Tytera 
 </h2>
 <li>
 <a href="https://github.com/BM-Database/database-tools/blob/master/Ailunce%20HD1-AdresTool-v%202.00.rar?raw=true">Ailunce HD1 AdresTool v2.00</a>
@@ -59,7 +59,7 @@ The UserDB FlashTool v2.00 mini modified by PD1LOI, can be used to download and 
 The Tytera-2017 UserDbTool v2.00 modified by PD1LOI, can be used to download/flash firmware and to download/flash the latest user database.
 <br>
 <hr>
-<h2 id="dutch">Brandmeister database tools voor Tytera, Ailunce en Anytone
+<h2 id="dutch">Brandmeister database tools voor Ailunce, Anytone en Tytera
 </h2>
 <li>
 <a href="https://github.com/BM-Database/database-tools/blob/master/Ailunce%20HD1-AdresTool-v%202.00.rar?raw=true">Ailunce HD1 AdresTool v2.00</a>
@@ -92,7 +92,7 @@ De Ailunce HD1 AdresTool v2.00 aangepast door PD1LOI, kan worden gebruikt om de 
 De Anytone AdresTool v2.00 aangepast door PD1LOI, kan worden gebruikt om de laatste user database te downloaden.
 <br>
 <hr>
-<h2 id="german">Brandmeister database tools für Tytera, Ailunce und Anytone
+<h2 id="german">Brandmeister database tools für Ailunce, Anytone und Tytera
 </h2>
 <li>
 <a href="https://github.com/BM-Database/database-tools/blob/master/Ailunce%20HD1-AdresTool-v%202.00.rar?raw=true">Ailunce HD1 AdresTool v2.00</a>
