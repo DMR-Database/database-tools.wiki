@@ -1,5 +1,3 @@
-Tytera-2017 UserDbTool v2.00
-
 <p align="center">
 <a href="#english">English</a> - 
 <a href="#dutch">Dutch</a> - 
