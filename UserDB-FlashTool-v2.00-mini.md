@@ -39,7 +39,7 @@ De UserDB FlashTool v2.00 mini aangepast door PD1LOI, kan worden gebruikt om de 
 <a href="https://github.com/BM-Database/database-tools/raw/master/UserDB-FlashTool-v%202.00-mini-NL.rar">UserDB FlashTool v2.00 mini</a>
 </li>
 <br>
-Das UserDB FlashTool v2.00 mini von PD1LOI modifiziert, kan verwendet werden um die die letzte user database zu downloaden ind flashen.
+Das UserDB FlashTool v2.00 mini von PD1LOI modifiziert, kan verwendet werden um die die letzte user database zu downloaden und flashen.
 <br>
 <hr>
 <h1 id="helpus">Sorry we did not find your language</h1>
