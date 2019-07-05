@@ -77,12 +77,6 @@ The Tytera-2017 UserDbTool v2.00 modified by PD1LOI, can be used to download/fla
 <a href="https://github.com/BM-Database/database-tools/blob/master/Tytera-2017%20UserDbTool%20-%202.00.rar?raw=true">Tytera-2017 UserDbTool v2.00</a>
 </li>
 <br>
-<b>Tytera MD380 & MD390</b>
-<br>
-De TyteraFlashTool v2.00 KD4Z van KG5RKI en aangepast door PD1LOI, kan worden gebruikt om firmware te downloaden/flashen en laatste user database te downloaden/flashen.
-<br><br>
-De UserDB FlashTool v2.00 mini aangepast door PD1LOI, kan worden gebruikt om de laatste user database te downloaden en flashen.
-<br><br>
 <b>Ailunce HD1</b>
 <br>
 De Ailunce HD1 AdresTool v2.00 aangepast door PD1LOI, kan worden gebruikt om de laatste user database te downloaden.
@@ -90,6 +84,16 @@ De Ailunce HD1 AdresTool v2.00 aangepast door PD1LOI, kan worden gebruikt om de 
 <b>Anytone</b>
 <br>
 De Anytone AdresTool v2.00 aangepast door PD1LOI, kan worden gebruikt om de laatste user database te downloaden.
+<br><br>
+<b>Tytera MD380 & MD390</b>
+<br>
+De TyteraFlashTool v2.00 KD4Z van KG5RKI en aangepast door PD1LOI, kan worden gebruikt om firmware te downloaden/flashen en laatste user database te downloaden/flashen.
+<br><br>
+De UserDB FlashTool v2.00 mini aangepast door PD1LOI, kan worden gebruikt om de laatste user database te downloaden en flashen.
+<br><br>
+<b>Tytera MD-2017</b>
+<br>
+De Tytera-2017 UserDbTool v2.00 aangepast door PD1LOI, kan worden gebruikt om de laatste user database te downloaden en flashen.
 <br>
 <hr>
 <h2 id="german">Brandmeister database tools für Ailunce, Anytone und Tytera
