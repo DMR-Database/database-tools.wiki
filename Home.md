@@ -130,7 +130,7 @@ Das UserDB FlashTool v2.00 mini von PD1LOI modifiziert, kan verwendet werden um 
 <br><br>
 <b>Tytera MD-2017</b>
 <br>
-Das ytera-2017 UserDbTool v2.00 von PD1LOI modifiziert, kan verwendet werden um die die letzte user database zu downloaden und flashen.
+Das Tytera-2017 UserDbTool v2.00 von PD1LOI modifiziert, kan verwendet werden um die die letzte user database zu downloaden und flashen.
 <br>
 <hr>
 <h1 id="helpus">Sorry we did not find your language</h1>
