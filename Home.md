@@ -40,7 +40,7 @@
 <b>Tytera MD380 & MD390</b>
 <br>
 The TyteraFlashTool v2.00 KD4Z made by KG5RKI and modified by PD1LOI, can be used to download/flash firmware and to download/flash the latest user database.
-<br>
+<br><br>
 The UserDB FlashTool v2.00 mini modified by PD1LOI, can be used to download and flash the latest user database.
 <br><br>
 <b>Ailunce HD1</b>
@@ -68,6 +68,8 @@ The Anytone AdresTool v2.00 modified by PD1LOI, can be used to download the late
 <br>
 De TyteraFlashTool v2.00 KD4Z van KG5RKI en aangepast door PD1LOI, kan worden gebruikt om firmware te downloaden/flashen en laatste user database te downloaden/flashen.
 <br><br>
+De UserDB FlashTool v2.00 mini aangepast door PD1LOI, kan worden gebruikt om de laatste user database te downloaden en flashen.
+<br><br>
 <b>Ailunce HD1</b>
 <br>
 De Ailunce HD1 AdresTool v2.00 aangepast door PD1LOI, kan worden gebruikt om de laatste user database te downloaden.
@@ -92,6 +94,8 @@ De Anytone AdresTool v2.00 aangepast door PD1LOI, kan worden gebruikt om de laat
 <b>Tytera MD380 & MD390</b>
 <br>
 Das TyteraFlashTool v2.00 KD4Z von KG5RKI und von PD1LOI modifiziert, kan verwendet werden um die firmware zu downloaden/flashen und die letzte user database zu downloaden/flashen.
+<br><br>
+Das UserDB FlashTool v2.00 mini von PD1LOI modifiziert, kan verwendet werden um die die letzte user database zu downloaden und flashen.
 <br><br>
 <b>Ailunce HD1</b>
 <br>
