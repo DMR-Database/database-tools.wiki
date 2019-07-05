@@ -39,7 +39,7 @@ De Tytera-2017 UserDbTool v2.00 aangepast door PD1LOI, kan worden gebruikt om de
 <a href="https://github.com/BM-Database/database-tools/blob/master/Tytera-2017%20UserDbTool%20-%202.00.rar?raw=true">Tytera-2017 UserDbTool v2.00</a>
 </li>
 <br>
-Das TTytera-2017 UserDbTool v2.00 von PD1LOI modifiziert, kan verwendet werden um die letzte user database zu downloaden.
+Das Tytera-2017 UserDbTool v2.00 von PD1LOI modifiziert, kan verwendet werden um die letzte user database zu downloaden.
 <br>
 <hr>
 <h1 id="helpus">Sorry we did not find your language</h1>
