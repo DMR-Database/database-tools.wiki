@@ -16,7 +16,7 @@ Tytera-2017 UserDbTool - 2.00.rar
 <hr>
 <br>
 <p align="center">
-<a href="https://github.com/BM-Database" target="_blank"><img src="../raw/master/img/TyteraFlashTool v2.00-KD4Z.png"></a>
+<a href="https://github.com/BM-Database" target="_blank"><img src="../raw/master/img/Tytera-2017 UserDbTool - 2.00.png"></a>
 <br>
 </p>
 <hr>
