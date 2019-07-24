@@ -1,0 +1,1 @@
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/nDSQBw86XHs/0.jpg)](https://www.youtube.com/watch?v=nDSQBw86XHs "Video Title")
