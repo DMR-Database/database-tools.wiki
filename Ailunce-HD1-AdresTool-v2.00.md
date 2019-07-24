@@ -24,7 +24,7 @@
 <a href="https://github.com/BM-Database/database-tools/blob/master/Ailunce%20HD1-AdresTool-v%202.00.rar?raw=true">Ailunce HD1 AdresTool v2.00</a>
 </li>
 <br>
-The Ailunce HD1 AdresTool v2.00 modified by BrandMeister User Database Team, can be used to download the latest user database.
+The Ailunce HD1 AdresTool v2.00 by the BrandMeister User Database Team, can be used to download the latest user database.
 <br>
 <hr>
 <h2 id="dutch">Brandmeister database tools voor Ailunce HD1
@@ -33,7 +33,7 @@ The Ailunce HD1 AdresTool v2.00 modified by BrandMeister User Database Team, can
 <a href="https://github.com/BM-Database/database-tools/blob/master/Ailunce%20HD1-AdresTool-v%202.00.rar?raw=true">Ailunce HD1 AdresTool v2.00</a>
 </li>
 <br>
-De Ailunce HD1 AdresTool v2.00 aangepast door BrandMeister User Database Team, kan worden gebruikt om de laatste user database te downloaden.
+De Ailunce HD1 AdresTool v2.00 van het BrandMeister User Database Team, kan worden gebruikt om de laatste user database te downloaden.
 <br>
 <hr>
 <h2 id="german">Brandmeister database tools für Ailunce HD1
@@ -42,7 +42,7 @@ De Ailunce HD1 AdresTool v2.00 aangepast door BrandMeister User Database Team, k
 <a href="https://github.com/BM-Database/database-tools/blob/master/Ailunce%20HD1-AdresTool-v%202.00.rar?raw=true">Ailunce HD1 AdresTool v2.00</a>
 </li>
 <br>
-Das Ailunce HD1 AdresTool v2.00 von dem BrandMeister User Database Team modifiziert, kan verwendet werden um die letzte user database zu downloaden.
+Das Ailunce HD1 AdresTool v2.00 von dem BrandMeister User Database Team, kan verwendet werden um die letzte user database zu downloaden.
 <br>
 <hr>
 <h1 id="helpus">Sorry we did not find your language</h1>
