@@ -23,7 +23,7 @@
 <a href="https://github.com/BM-Database/database-tools/blob/master/Tytera-2017%20UserDbTool%20-%202.00.rar?raw=true">Tytera-2017 UserDbTool v2.00</a>
 </li>
 <br>
-The Tytera-2017 UserDbTool v2.00 by the BrandMeister User Database Team, can be used to download the latest user database.
+The Tytera-2017 UserDbTool v2.00 by the BrandMeister User Database Team, can be used to download the latest user database directly from github.
 <br>
 <hr>
 <h2 id="dutch">Brandmeister database tools voor Tytera MD-2017</h2>
@@ -31,7 +31,7 @@ The Tytera-2017 UserDbTool v2.00 by the BrandMeister User Database Team, can be 
 <a href="https://github.com/BM-Database/database-tools/blob/master/Tytera-2017%20UserDbTool%20-%202.00.rar?raw=true">Tytera-2017 UserDbTool v2.00</a>
 </li>
 <br>
-De Tytera-2017 UserDbTool v2.00 van het BrandMeister User Database Team, kan worden gebruikt om de laatste user database te downloaden.
+De Tytera-2017 UserDbTool v2.00 van het BrandMeister User Database Team, kan worden gebruikt om de laatste user database direct van github te downloaden.
 <br>
 <hr>
 <h2 id="german">Brandmeister database tools für Tytera MD-2017</h2>
@@ -39,7 +39,7 @@ De Tytera-2017 UserDbTool v2.00 van het BrandMeister User Database Team, kan wor
 <a href="https://github.com/BM-Database/database-tools/blob/master/Tytera-2017%20UserDbTool%20-%202.00.rar?raw=true">Tytera-2017 UserDbTool v2.00</a>
 </li>
 <br>
-Das Tytera-2017 UserDbTool v2.00 von dem BrandMeister User Database Team, kan verwendet werden um die letzte user database zu downloaden.
+Das Tytera-2017 UserDbTool v2.00 von dem BrandMeister User Database Team, kan verwendet werden um die letzte user database direkt von github zu downloaden.
 <br>
 <hr>
 <h1 id="helpus">Sorry we did not find your language</h1>
