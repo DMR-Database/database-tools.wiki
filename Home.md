@@ -89,7 +89,7 @@ De Anytone AdresTool v2.00 aangepast door het BrandMeister User Database Team, k
 <br>
 De TyteraFlashTool v2.00 KD4Z van KG5RKI en aangepast door het BrandMeister User Database Team, kan worden gebruikt om firmware te downloaden/flashen en laatste user database te downloaden/flashen.
 <br><br>
-De UserDB FlashTool v2.00 mini aangepast door the BrandMeister Database Team, kan worden gebruikt om de laatste user database te downloaden en flashen.
+De UserDB FlashTool v2.00 mini aangepast door the BrandMeister User Database Team, kan worden gebruikt om de laatste user database te downloaden en flashen.
 <br><br>
 <b>Tytera MD-2017</b>
 <br>
