@@ -1,4 +1,3 @@
-<p align="center">
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/nDSQBw86XHs/0.jpg)](https://www.youtube.com/watch?v=nDSQBw86XHs "If you have a Anytone you need this free software!")
 <h2>CHECK THIS OUT</h2>
 </br>
