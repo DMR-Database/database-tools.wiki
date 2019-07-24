@@ -23,14 +23,14 @@
 <a href="https://github.com/BM-Database/database-tools/raw/master/UserDB-FlashTool-v%202.00-mini-NL.rar">UserDB FlashTool v2.00 mini</a>
 </li>
 <br>
-The UserDB FlashTool v2.00 mini by the BrandMeister User Database Team, can be used to download and flash the latest user database.
+The UserDB FlashTool v2.00 mini by the BrandMeister User Database Team, can be used to download and flash the latest user database directly from github.
 <br>
 <hr>
 <h2 id="dutch">Brandmeister database tools voor Tytera</h2>
 <li>
 <a href="https://github.com/BM-Database/database-tools/raw/master/UserDB-FlashTool-v%202.00-mini-NL.rar">UserDB FlashTool v2.00 mini</a>
 </li><br>
-De UserDB FlashTool v2.00 mini van het BrandMeister User Database Team, kan worden gebruikt om de laatste user database te downloaden en flashen.
+De UserDB FlashTool v2.00 mini van het BrandMeister User Database Team, kan worden gebruikt om de laatste user database direct van github te downloaden en flashen.
 <br>
 <hr>
 <h2 id="german">Brandmeister database tools für Tytera
@@ -39,7 +39,7 @@ De UserDB FlashTool v2.00 mini van het BrandMeister User Database Team, kan word
 <a href="https://github.com/BM-Database/database-tools/raw/master/UserDB-FlashTool-v%202.00-mini-NL.rar">UserDB FlashTool v2.00 mini</a>
 </li>
 <br>
-Das UserDB FlashTool v2.00 mini von dem BrandMeister User Database Team, kan verwendet werden um die die letzte user database zu downloaden und flashen.
+Das UserDB FlashTool v2.00 mini von dem BrandMeister User Database Team, kan verwendet werden um die die letzte user database direkt von github zu downloaden und flashen.
 <br>
 <hr>
 <h1 id="helpus">Sorry we did not find your language</h1>
