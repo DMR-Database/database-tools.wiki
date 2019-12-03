@@ -40,24 +40,24 @@
 <br>
 <b>Ailunce HD1</b>
 <br>
-The Ailunce HD1 AdresTool v2.00 by the BrandMeister User Database Team, can be used to download the latest user database directly from github.
+The Ailunce HD1 AdresTool v2.00 by the DMR User Database Team, can be used to download the latest user database directly from github.
 <br><br>
 <b>Anytone</b>
 <br>
-The Anytone AdresTool v2.00 by the BrandMeister User Database Team, can be used to download the latest user database directly from github.
+The Anytone AdresTool v2.00 by the DMR User Database Team, can be used to download the latest user database directly from github.
 <br><br>
 <b>Tytera MD380 & MD390</b>
 <br>
-The TyteraFlashTool v2.00 KD4Z made by KG5RKI and modified by the BrandMeister User Database Team, can be used to download/flash firmware and to download/flash the latest user database directly from github.
+The TyteraFlashTool v2.00 KD4Z made by KG5RKI and modified by the DMR User Database Team, can be used to download/flash firmware and to download/flash the latest user database directly from github.
 <br><br>
-The UserDB FlashTool v2.00 mini by the BrandMeister User Database Team, can be used to download and flash the latest user database directly from github.
+The UserDB FlashTool v2.00 mini by the DMR User Database Team, can be used to download and flash the latest user database directly from github.
 <br><br>
 <b>Tytera MD-2017</b>
 <br>
-The Tytera-2017 UserDbTool v2.00 by the BrandMeister User Database Team, can be used to download the latest user database directly from github.
+The Tytera-2017 UserDbTool v2.00 by the DMR User Database Team, can be used to download the latest user database directly from github.
 <br>
 <hr>
-<h2 id="dutch">Brandmeister database tools voor Ailunce, Anytone en Tytera
+<h2 id="dutch">DMR user database tools voor Ailunce, Anytone en Tytera
 </h2>
 <li>
 <a href="https://github.com/DMR-Database/database-tools/blob/master/Ailunce%20HD1-AdresTool-v%202.00.rar?raw=true">Ailunce HD1 AdresTool v2.00</a>
@@ -77,24 +77,24 @@ The Tytera-2017 UserDbTool v2.00 by the BrandMeister User Database Team, can be 
 <br>
 <b>Ailunce HD1</b>
 <br>
-De Ailunce HD1 AdresTool v2.00 van het BrandMeister User Database Team, kan worden gebruikt om de laatste user database direct van github te downloaden.
+De Ailunce HD1 AdresTool v2.00 van het DMR User Database Team, kan worden gebruikt om de laatste user database direct van github te downloaden.
 <br><br>
 <b>Anytone</b>
 <br>
-De Anytone AdresTool v2.00 van het BrandMeister User Database Team, kan worden gebruikt om de laatste user database direct van github te downloaden.
+De Anytone AdresTool v2.00 van het DMR User Database Team, kan worden gebruikt om de laatste user database direct van github te downloaden.
 <br><br>
 <b>Tytera MD380 & MD390</b>
 <br>
-De TyteraFlashTool v2.00 KD4Z van KG5RKI en aangepast door het BrandMeister User Database Team, kan worden gebruikt om firmware te downloaden/flashen en laatste user database direct van github te downloaden/flashen.
+De TyteraFlashTool v2.00 KD4Z van KG5RKI en aangepast door het DMR User Database Team, kan worden gebruikt om firmware te downloaden/flashen en laatste user database direct van github te downloaden/flashen.
 <br><br>
-De UserDB FlashTool v2.00 mini van het BrandMeister User Database Team, kan worden gebruikt om de laatste user database direct van github te downloaden en flashen.
+De UserDB FlashTool v2.00 mini van het DMR User Database Team, kan worden gebruikt om de laatste user database direct van github te downloaden en flashen.
 <br><br>
 <b>Tytera MD-2017</b>
 <br>
-De Tytera-2017 UserDbTool v2.00 van het BrandMeister User Database Team, kan worden gebruikt om de laatste user database direct van github te downloaden.
+De Tytera-2017 UserDbTool v2.00 van het DMR User Database Team, kan worden gebruikt om de laatste user database direct van github te downloaden.
 <br>
 <hr>
-<h2 id="german">Brandmeister database tools für Ailunce, Anytone und Tytera
+<h2 id="german">DMR user database tools für Ailunce, Anytone und Tytera
 </h2>
 <li>
 <a href="https://github.com/DMR-Database/database-tools/blob/master/Ailunce%20HD1-AdresTool-v%202.00.rar?raw=true">Ailunce HD1 AdresTool v2.00</a>
@@ -114,21 +114,21 @@ De Tytera-2017 UserDbTool v2.00 van het BrandMeister User Database Team, kan wor
 <br>
 <b>Ailunce HD1</b>
 <br>
-Das Ailunce HD1 AdresTool v2.00 von dem BrandMeister User Database Team, kan verwendet werden um die letzte user database direkt von github zu downloaden.
+Das Ailunce HD1 AdresTool v2.00 von dem DMR User Database Team, kan verwendet werden um die letzte user database direkt von github zu downloaden.
 <br><br>
 <b>Anytone</b>
 <br>
-Das Anytone AdresTool v2.00 von dem BrandMeister User Database Team, kan verwendet werden um die letzte user database direkt von github zu downloaden.
+Das Anytone AdresTool v2.00 von dem DMR User Database Team, kan verwendet werden um die letzte user database direkt von github zu downloaden.
 <br><br>
 <b>Tytera MD380 & MD390</b>
 <br>
-Das TyteraFlashTool v2.00 KD4Z von KG5RKI und von dem BrandMeister User Database Team modifiziert, kan verwendet werden um die firmware zu downloaden/flashen und die letzte user database direkt von github zu downloaden/flashen.
+Das TyteraFlashTool v2.00 KD4Z von KG5RKI und von dem DMR User Database Team modifiziert, kan verwendet werden um die firmware zu downloaden/flashen und die letzte user database direkt von github zu downloaden/flashen.
 <br><br>
-Das UserDB FlashTool v2.00 mini von dem BrandMeister User Database Team, kan verwendet werden um die letzte user database direkt von github zu downloaden und flashen.
+Das UserDB FlashTool v2.00 mini von dem DMR User Database Team, kan verwendet werden um die letzte user database direkt von github zu downloaden und flashen.
 <br><br>
 <b>Tytera MD-2017</b>
 <br>
-Das Tytera-2017 UserDbTool v2.00 von dem BrandMeister User Database Team, kan verwendet werden um die letzte user database direkt von github zu downloaden.
+Das Tytera-2017 UserDbTool v2.00 von dem DMR User Database Team, kan verwendet werden um die letzte user database direkt von github zu downloaden.
 <br>
 <hr>
 <h1 id="helpus">Sorry we did not find your language</h1>
