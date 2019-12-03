@@ -14,35 +14,35 @@
 <hr>
 <br>
 <p align="center">
-<a href="https://github.com/BM-Database" target="_blank"><img src="../raw/master/img/Anytone AdresTool v 2.00.png"></a>
+<a href="https://github.com/DMR-Database" target="_blank"><img src="../raw/master/img/Anytone AdresTool v 2.00.png"></a>
 <br>
 </p>
 <hr>
-<h2 id="english">Brandmeister database tools for Anytone
+<h2 id="english">DMR user database tools for Anytone
 </h2>
 <li>
-<a href="https://github.com/BM-Database/database-tools/blob/master/Anytone%20AdresTool%20v%202.00.rar?raw=true">Anytone AdresTool v2.00</a>
+<a href="https://github.com/DMR-Database/database-tools/blob/master/Anytone%20AdresTool%20v%202.00.rar?raw=true">Anytone AdresTool v2.00</a>
 </li>
 <br>
-The Anytone AdresTool v2.00 by the BrandMeister User Database Team, can be used to download the latest user database directly from github.
+The Anytone AdresTool v2.00 by the DMR User Database Team, can be used to download the latest user database directly from github.
 <br>
 <hr>
-<h2 id="dutch">Brandmeister database tools voor Anytone
+<h2 id="dutch">DMR user database tools voor Anytone
 </h2>
 <li>
-<a href="https://github.com/BM-Database/database-tools/blob/master/Anytone%20AdresTool%20v%202.00.rar?raw=true">Anytone AdresTool v2.00</a>
+<a href="https://github.com/DMR-Database/database-tools/blob/master/Anytone%20AdresTool%20v%202.00.rar?raw=true">Anytone AdresTool v2.00</a>
 </li>
 <br>
-De Anytone AdresTool v2.00 van het BrandMeister User Database Team, kan worden gebruikt om de laatste user database direct van github te downloaden.
+De Anytone AdresTool v2.00 van het DMR User Database Team, kan worden gebruikt om de laatste user database direct van github te downloaden.
 <br>
 <hr>
-<h2 id="german">Brandmeister database tools für Anytone
+<h2 id="german">DMR user database tools für Anytone
 </h2>
 <li>
-<a href="https://github.com/BM-Database/database-tools/blob/master/Anytone%20AdresTool%20v%202.00.rar?raw=true">Anytone AdresTool v2.00</a>
+<a href="https://github.com/DMR-Database/database-tools/blob/master/Anytone%20AdresTool%20v%202.00.rar?raw=true">Anytone AdresTool v2.00</a>
 </li>
 <br>
-Das Anytone AdresTool v2.00 von dem BrandMeister User Database Team, kan verwendet werden um die letzte user database direkt von github zu downloaden.
+Das Anytone AdresTool v2.00 von dem DMR User Database Team, kan verwendet werden um die letzte user database direkt von github zu downloaden.
 <br>
 <hr>
 <h1 id="helpus">Sorry we did not find your language</h1>
