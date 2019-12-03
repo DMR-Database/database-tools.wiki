@@ -3,5 +3,5 @@
 <h2>Digital Analogue Ham made a nice video about our tool</h2>
 </center>
 </br>
-Digital Analogue Ham made a nice video about our tool. <b>Thank you</b> so much from the Brandmeister User Database Team
+Digital Analogue Ham made a nice video about our tool. <b>Thank you</b> so much from the DMR User Database Team
 </br>
