@@ -14,32 +14,32 @@
 <hr>
 <br>
 <p align="center">
-<a href="https://github.com/BM-Database" target="_blank"><img src="../raw/master/img/Tytera-2017 UserDbTool - 2.00.png"></a>
+<a href="https://github.com/DMR-Database" target="_blank"><img src="../raw/master/img/Tytera-2017 UserDbTool - 2.00.png"></a>
 <br>
 </p>
 <hr>
-<h2 id="english">Brandmeister database tools for Tytera MD-2017</h2>
+<h2 id="english">DMR user database tools for Tytera MD-2017</h2>
 <li>
-<a href="https://github.com/BM-Database/database-tools/blob/master/Tytera-2017%20UserDbTool%20-%202.00.rar?raw=true">Tytera-2017 UserDbTool v2.00</a>
+<a href="https://github.com/DMR-Database/database-tools/blob/master/Tytera-2017%20UserDbTool%20-%202.00.rar?raw=true">Tytera-2017 UserDbTool v2.00</a>
 </li>
 <br>
-The Tytera-2017 UserDbTool v2.00 by the BrandMeister User Database Team, can be used to download the latest user database directly from github.
+The Tytera-2017 UserDbTool v2.00 by the DMR User Database Team, can be used to download the latest user database directly from github.
 <br>
 <hr>
-<h2 id="dutch">Brandmeister database tools voor Tytera MD-2017</h2>
+<h2 id="dutch">DMR user database tools voor Tytera MD-2017</h2>
 <li>
-<a href="https://github.com/BM-Database/database-tools/blob/master/Tytera-2017%20UserDbTool%20-%202.00.rar?raw=true">Tytera-2017 UserDbTool v2.00</a>
+<a href="https://github.com/DMR-Database/database-tools/blob/master/Tytera-2017%20UserDbTool%20-%202.00.rar?raw=true">Tytera-2017 UserDbTool v2.00</a>
 </li>
 <br>
-De Tytera-2017 UserDbTool v2.00 van het BrandMeister User Database Team, kan worden gebruikt om de laatste user database direct van github te downloaden.
+De Tytera-2017 UserDbTool v2.00 van het DMR User Database Team, kan worden gebruikt om de laatste user database direct van github te downloaden.
 <br>
 <hr>
-<h2 id="german">Brandmeister database tools für Tytera MD-2017</h2>
+<h2 id="german">DMR user database tools für Tytera MD-2017</h2>
 <li>
-<a href="https://github.com/BM-Database/database-tools/blob/master/Tytera-2017%20UserDbTool%20-%202.00.rar?raw=true">Tytera-2017 UserDbTool v2.00</a>
+<a href="https://github.com/DMR-Database/database-tools/blob/master/Tytera-2017%20UserDbTool%20-%202.00.rar?raw=true">Tytera-2017 UserDbTool v2.00</a>
 </li>
 <br>
-Das Tytera-2017 UserDbTool v2.00 von dem BrandMeister User Database Team, kan verwendet werden um die letzte user database direkt von github zu downloaden.
+Das Tytera-2017 UserDbTool v2.00 von dem DMR User Database Team, kan verwendet werden um die letzte user database direkt von github zu downloaden.
 <br>
 <hr>
 <h1 id="helpus">Sorry we did not find your language</h1>
