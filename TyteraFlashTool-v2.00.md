@@ -30,7 +30,8 @@ The TyteraFlashTool v2.00 KD4Z made by KG5RKI and modified by the DMR User Datab
 <li>
 <a href="https://github.com/DMR-Database/database-tools/blob/master/TyteraFlashTool%20v2.00-KD4Z.rar?raw=true">TyteraFlashTool v2.00</a>
 </li><br>
-De TyteraFlashTool v2.00 KD4Z van KG5RKI en aangepast door het DMR User Database Team, kan worden gebruikt om firmware te downloaden/flashen en laatste user database direct van github te downloaden/flashen.hr>
+De TyteraFlashTool v2.00 KD4Z van KG5RKI en aangepast door het DMR User Database Team, kan worden gebruikt om firmware te downloaden/flashen en laatste user database direct van github te downloaden/flashen.
+<hr>
 <h2 id="german">DMR user database tools für Tytera
 </h2>
 <li>
