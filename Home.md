@@ -14,15 +14,13 @@
 <hr>
 <br>
 <p align="center">
-<a href="https://github.com/BM-Database" target="_blank"><img src="../raw/master/img/BM-logo2.gif" width="360"></a>
-<br>
 <a href="https://www.communicationworld.nl" target="_blank"><img src="../raw/master/img/BM-comworld.jpg" width="360"></a>
 <br>
 <a href="https://www.wimo.com" target="_blank"><img src="../raw/master/img/wimo_logo_new2019.jpg" width="360"></a>
 <br>
 </p>
 <hr>
-<h2 id="english">Brandmeister database tools for Ailunce, Anytone and Tytera 
+<h2 id="english">DMR user database tools for Ailunce, Anytone and Tytera 
 </h2>
 <li>
 <a href="https://github.com/BM-Database/database-tools/blob/master/Ailunce%20HD1-AdresTool-v%202.00.rar?raw=true">Ailunce HD1 AdresTool v2.00</a>
